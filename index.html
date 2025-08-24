@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inventory Management System</title>
+  <link rel="stylesheet" href="./style/style.css">
+</head>
+<body>
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2>📦 Inventory</h2>
+    <nav>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#products">Products</a>
+      <a href="#categories">Categories</a>
+      <a href="#suppliers">Suppliers</a>
+      <a href="#settings">Settings</a>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Dashboard -->
+    <section id="dashboard" class="section">
+      <h1>Dashboard</h1>
+      <div class="cards">
+        <div class="card">Products: <span id="totalProducts">0</span></div>
+        <div class="card">Categories: <span id="totalCategories">0</span></div>
+        <div class="card">Suppliers: <span id="totalSuppliers">0</span></div>
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section id="products" class="section">
+      <h1>Products</h1>
+      <form id="productForm">
+        <input type="text" id="productName" placeholder="Product Name" required>
+        <select id="productCategory" required></select>
+        <select id="productSupplier" required></select>
+        <input type="number" id="productQuantity" placeholder="Quantity" required>
+        <button type="submit">Add Product</button>
+      </form>
+      <table id="productTable">
+        <thead>
+          <tr>
+            <th>#</th><th>Name</th><th>Category</th><th>Supplier</th><th>Qty</th><th>Action</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <!-- Categories -->
+    <section id="categories" class="section">
+      <h1>Categories</h1>
+      <form id="categoryForm">
+        <input type="text" id="categoryName" placeholder="Category Name" required>
+        <button type="submit">Add Category</button>
+      </form>
+      <ul id="categoryList"></ul>
+    </section>
+
+    <!-- Suppliers -->
+    <section id="suppliers" class="section">
+      <h1>Suppliers</h1>
+      <form id="supplierForm">
+        <input type="text" id="supplierName" placeholder="Supplier Name" required>
+        <input type="text" id="supplierContact" placeholder="Contact Info" required>
+        <button type="submit">Add Supplier</button>
+      </form>
+      <table id="supplierTable">
+        <thead>
+          <tr>
+            <th>#</th><th>Name</th><th>Contact</th><th>Action</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <!-- Settings -->
+    <section id="settings" class="section">
+      <h1>Settings</h1>
+      <button class="theme-toggle">🌙 Toggle Dark Mode</button>
+    </section>
+  </main>
+
+  <script src="./js/scripts.js"></script>
+</body>
+</html>
